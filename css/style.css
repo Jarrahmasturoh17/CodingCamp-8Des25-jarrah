@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0c1021;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.card {
+    background-color: #1d2033;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 20px #00000060;
+}
+
+.title {
+    margin: 0 0 20px 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.input-text, .input-date {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background-color: #2d314d;
+    color: white;
+    flex: 1;
+}
+
+.btn-add {
+    width: 40px;
+    background-color: #6b7aff;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0 20px 0;
+}
+
+.btn-filter, .btn-delete-all {
+    padding: 8px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-filter {
+    background-color: #39406a;
+    color: white;
+}
+
+.btn-delete-all {
+    background-color: #6b7aff;
+    color: white;
+}
+
+.todo-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+.todo-table th {
+    background-color: #2d314d;
+    padding: 10px;
+}
+
+.todo-table td {
+    padding: 10px;
+    background-color: #1d2033;
+    border-bottom: 1px solid #2d314d;
+}
+
+.empty {
+    text-align: center;
+    color: #999;
+}
+
+.btn-action {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.btn-done {
+    background-color: #21c97a;
+    color: white;
+}
+
+.btn-delete {
+    background-color: #ff4d4d;
+    color: white;
+}
